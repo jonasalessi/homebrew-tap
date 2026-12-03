@@ -2,7 +2,6 @@
 class Cdd < Formula
   desc "Measure code quality with Cognitive-Driven Development"
   homepage "https://github.com/jonasalessi/cdd-lint"
-  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
