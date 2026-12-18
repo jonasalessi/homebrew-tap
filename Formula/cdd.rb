@@ -6,23 +6,23 @@ class Cdd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.5.0/cdd_0.5.0_darwin_arm64.tar.gz"
-      sha256 "d9bf2f59abe7180d422b25f738a5ffc829aff677c68f71edbf7965ae503cb551"
+      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.6.0/cdd_0.6.0_darwin_arm64.tar.gz"
+      sha256 "716dd9ffddbbeda55ef01f3307604380292800aafdfd62e9174ac988d124da4a"
     end
     on_intel do
-      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.5.0/cdd_0.5.0_darwin_amd64.tar.gz"
-      sha256 "76c3bcbf250b6873b7d8c4f5bbc05159cb49d7fb1dc20573d380aebdcfefa8a0"
+      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.6.0/cdd_0.6.0_darwin_amd64.tar.gz"
+      sha256 "c32af2337d28034cf126ac5ae65c47976e9d6fe0dd320a3b3a803078ce8184da"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.5.0/cdd_0.5.0_linux_arm64.tar.gz"
-      sha256 "79df0a500bc8f2919a7d718024635022f94633c2539200dec321f367d639a85a"
+      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.6.0/cdd_0.6.0_linux_arm64.tar.gz"
+      sha256 "e877f400ea5d56bae487b61dda058997901fc73472f35d7b13dcb02688a19007"
     end
     on_intel do
-      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.5.0/cdd_0.5.0_linux_amd64.tar.gz"
-      sha256 "33ce99fa24db5984adbd474a3c28f8a68f23b457c0dca8140a34b10c5b5db4b9"
+      url "https://github.com/jonasalessi/cdd-lint/releases/download/v0.6.0/cdd_0.6.0_linux_amd64.tar.gz"
+      sha256 "9d0fffbf6fb70c84c9c671d5e1bff3a3ae72a4668e41158461a812d3f7eec0b8"
     end
   end
 
